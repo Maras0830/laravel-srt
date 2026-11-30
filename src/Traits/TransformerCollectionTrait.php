@@ -63,7 +63,7 @@ trait TransformerCollectionTrait
      * @throws TransformerException
      * @throws \ReflectionException
      */
-    public function transCollection($collection, TransformerAbstract $transformerAbstract = null)
+    public function transCollection($collection, ?TransformerAbstract $transformerAbstract = null)
     {
         $this->loadRequiredRelationKeys($collection);
 
@@ -89,7 +89,7 @@ trait TransformerCollectionTrait
      * @throws TransformerException
      * @throws \ReflectionException
      */
-    public function transCollectionGroup($collection, $group_key, TransformerAbstract $transformerAbstract = null, $keys = false)
+    public function transCollectionGroup($collection, $group_key, ?TransformerAbstract $transformerAbstract = null, $keys = false)
     {
         $result = [];
 
